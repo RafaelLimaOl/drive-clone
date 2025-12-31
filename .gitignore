@@ -1,0 +1,10 @@
+.vs/
+/DriveClone/bin
+/DriveClone/obj
+/DriveClone/Migrations
+
+/DriveClone.AppHost/bin
+/DriveClone.AppHost/obj
+
+/DriveClone.ServiceDefaults/bin
+/DriveClone.ServiceDefaults/obj

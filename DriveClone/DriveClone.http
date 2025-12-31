@@ -1,0 +1,6 @@
+@DriveClone_HostAddress = http://localhost:5051
+
+GET {{DriveClone_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
